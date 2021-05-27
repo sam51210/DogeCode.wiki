@@ -1,0 +1,2 @@
+# DogeCode
+Coding made **easy**.
